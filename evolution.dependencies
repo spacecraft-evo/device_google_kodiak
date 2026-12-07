@@ -1,0 +1,6 @@
+[
+  {
+    "repository": "device_google_spacecraft",
+    "target_path": "device/google/spacecraft"
+  }
+]
